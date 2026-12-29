@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" fill="#11151B"/>
+  <!-- Upper-left interlocking angular bracket (#F0F1EE) -->
+  <polygon fill="#F0F1EE" points="
+    190,88
+    348,88
+    376,116
+    314,178
+    224,178
+    178,224
+    178,314
+    116,376
+    88,348
+    88,190
+  "/>
+  <!-- Lower-right interlocking angular bracket (#F4556B) separated by crisp 24px diagonal channel -->
+  <polygon fill="#F4556B" points="
+    396,136
+    424,164
+    424,322
+    322,424
+    164,424
+    136,396
+    198,334
+    288,334
+    334,288
+    334,198
+  "/>
+</svg>
